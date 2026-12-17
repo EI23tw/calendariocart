@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuenta regresiva para Lili 🎄❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Nieve animada -->
+    <div id="nieve" aria-hidden="true"></div>
+
+    <main class="contenedor">
+        <header class="encabezado">
+            <h1>Para mi niña hermosa 🎄</h1>
+            <p class="subtitulo">Una carta y una canción nueva cada día hasta Navidad ✨</p>
+        </header>
+
+        <!-- Las 7 letras: L I L I A N A -->
+        <section id="letrasNombre" class="fila-letras"></section>
+
+        <!-- Carta Final del 25 de diciembre -->
+        <section id="seccionFinal" class="contenedor-final"></section>
+    </main>
+
+    <!-- Ventana emergente (Modal) con la Carta + Reproductor al lado -->
+    <div id="modalCarta" class="modal oculto" onclick="cerrarSiEsFondo(event)">
+        <div class="modal-caja">
+            <button class="btn-cerrar" onclick="cerrarCarta()" aria-label="Cerrar">✕</button>
+
+            <!-- Columna izquierda: La Carta -->
+            <div class="hoja-carta">
+                <span id="cartaFecha" class="etiqueta-fecha"></span>
+                <h2 id="cartaTitulo"></h2>
+                <div id="cartaContenido" class="texto-carta"></div>
+            </div>
+
+            <!-- Columna derecha: Reproductor de Música -->
+            <aside class="panel-musica">
+                <div id="discoVinilo" class="disco">
+                    <div class="disco-centro">🎵</div>
+                </div>
+
+                <div class="info-cancion">
+                    <span class="etiqueta-musica">Sonando para ti</span>
+                    <h3 id="nombreCancion">Canción</h3>
+                    <p id="artistaCancion">Morat</p>
+                </div>
+
+                <div class="controles-audio">
+                    <input type="range" id="barraProgreso" value="0" min="0" max="100" aria-label="Progreso de la canción">
+                    <div class="tiempos">
+                        <span id="tiempoActual">0:00</span>
+                        <span id="tiempoTotal">0:00</span>
+                    </div>
+                    <button id="btnPlayPausa" class="btn-play" onclick="alternarAudio()">▶</button>
+                </div>
+
+                <p id="avisoAudio" class="aviso-audio oculto">
+                    Agrega el archivo .mp3 en la carpeta "musica" para escucharla 🎧
+                </p>
+
+                <audio id="reproductorAudio"></audio>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Aviso anti-curiosos -->
+    <div id="avisoBloqueado" class="aviso oculto"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
