@@ -193,7 +193,18 @@ Me parece increíble cómo cada día nos conocemos mejor, y cómo, a pesar de to
 
 Es muy lindo que cada cosa bonita que veo por las calles, cada cosa rosa, me recuerde a ti y seas lo primero que viene a mi cabeza. Que me levante y seas mi primer y último pensamiento del día. Gracias por contarme siempre todo, porque por más que pasen los días, nuestra conexión solo se hace más fuerte y siento que eres mi lugar seguro.
 
-Somos muy melosos y muy pasionales, y eso me encanta, porque no dejo de ver a mi mujer, solo a mi mujer. Gracias por ser mi mejor regalo esta Navidad y por iluminar mis días. Te amo con todo mi corazón, hoy y siempre. ❤️`
+Somos muy melosos y muy pasionales, y eso me encanta, porque no dejo de ver a mi mujer, solo a mi mujer. Gracias por ser mi mejor regalo esta Navidad y por iluminar mis días. Te amo con todo mi corazón, hoy y siempre. ❤️
+
+Y bueno… antes de terminar, quiero aprovechar esta Navidad para hacerte una pregunta que ya te hice una vez, pero que hoy quiero volver a hacerte con todavía más certeza y con el corazón aún más enamorado que aquel día:
+
+Liliana Gómez Piña, ¿quieres volver a ser mi novia? ¿Quieres seguir siendo la mujer que ame toda mi vida, toda la eternidad, la persona con la que camine de la mano en los días soleados y en los días nublados?
+
+Porque si tuviera que elegir mil veces, las mil veces te volvería a elegir a ti. Quiero ser tu hogar, tu apoyo cuando el mundo pese, el que celebre cada uno de tus logros y el que te abrace fuerte cuando necesites descansar. No te prometo perfección, pero sí te prometo un amor sincero, fiel y eterno, de esos que no se rinden nunca. Porque tal como dijo tu mami una vez, si nos queremos de verdad, nunca hay que dejarnos ir.
+
+¿Me dejas seguir amándote por el resto de nuestras vidas, mi esposita? 💍❤️🎄
+
+Siempre tuyo,
+Luis ❤️`
     }
 ];
 
